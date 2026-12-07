@@ -58,7 +58,7 @@ export function Desfecho() {
       <CabecalhoEstudante
         contexto={ctx.dados}
         titulo={`Como foi: ${m.titulo}`}
-        descricao="Dois toques: escolha o resultado e, se quiser, escreva uma linha. É isso que fecha o ciclo e refina o perfil."
+        descricao="Dois toques: escolha o resultado e, se quiser, escreva uma linha. O registro fica no histórico do estudante, para a equipe acompanhar o que funcionou."
         voltarPara={`/materiais/${m.id}`}
         voltarRotulo="Voltar para o material"
       />
