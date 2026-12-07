@@ -37,7 +37,11 @@ const CICLO = [
     quem: "Docente",
     texto: "A professora cola o texto da aula e recebe a versão do estudante: trechos curtos, uma instrução por vez, contraste reforçado.",
   },
-  { nome: "Retroalimentar", quem: "Docente", texto: "Ela revisa, aprova, aplica e registra se funcionou. O resultado refina o perfil do próximo ciclo." },
+  {
+    nome: "Retroalimentar",
+    quem: "Docente",
+    texto: "Ela revisa, aprova, aplica e registra se funcionou. O resultado fica no histórico e orienta as observações do próximo ciclo.",
+  },
 ];
 
 const PAPEIS = [
